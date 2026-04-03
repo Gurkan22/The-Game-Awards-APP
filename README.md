@@ -306,6 +306,16 @@ O projeto utiliza `go_router` para navegação declarativa. As principais rotas 
 
 ---
 
-## Autor
+## Autores
 
-Projeto desenvolvido como parte de estudos em Flutter e Dart — Pedro Lucas Almeida dos Santos — Ciência da Computação, UFF.
+Desenvolvido por graduandos em Ciência da Computação da Universidade Federal Fluminense (UFF), Brasil, Rio de Janeiro.
+
+
+- **Danilo Rios Cerqueira Barbosa**
+
+- **João Vitor Carvalho Cecim**
+
+- **Miguel Barros de Azevedo**
+
+- **Pedro Lucas Almeida dos Santos**
+
